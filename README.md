@@ -16,6 +16,8 @@ Dedico parte do meu tempo desenvolvendo laboratórios práticos para simular top
 * Configuração de serviços de rede (DHCP, DNS) em servidores Linux
 * Monitoramento, análise de tráfego de rede e Hardening
 
+Link do Portfólio (https://github.com/GabrielNascimentoTI/rogue-dhcp-case..git)
+
 ## 🚀 Objetivos Profissionais
 
 Foco em atuar como **Analista de Suporte N2/N1**, **Infraestrutura Júnior** ou **Operador de NOC/SOC**, visando a transição consolidada para a área de **Segurança da Informação**.
