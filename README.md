@@ -1,16 +1,27 @@
-## Hi there 👋
+# Olá, eu sou o Gabriel Nascimento! 👋
 
-<!--
-**GabrielNascimentoTI/GabrielNascimentoTI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou profissional de Infraestrutura de TI e Suporte N2 com 2,5 anos de experiência prática em ambientes críticos de órgãos públicos. Atualmente, curso Análise e Desenvolvimento de Sistemas (UVA) e utilizo este espaço para documentar meus laboratórios práticos e projetos focados em Redes, Linux e Segurança da Informação.
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias e Ferramentas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Sistemas Operacionais:** Linux (Famílias RHEL/Fedora, Arch), Windows Client/Server
+* **Redes & Protocolos:** TCP/IP, DHCP, DNS, ARP, Subnetting, Roteamento, Segurança de Camada 2
+* **Ferramentas de Análise & CLI:** tcpdump, Nmap, ip route, ss, ping, traceroute
+* **Infraestrutura Física:** Cabeamento estruturado, Crimpagem, Montagem e Manutenção de Hardware
+
+## 🔬 Projetos & Home Lab
+
+Dedico parte do meu tempo desenvolvendo laboratórios práticos para simular topologias reais, aplicando conceitos de:
+* Mitigação e isolamento de servidores DHCP maliciosos (Rogue DHCP)
+* Configuração de serviços de rede (DHCP, DNS) em servidores Linux
+* Monitoramento, análise de tráfego de rede e Hardening
+
+## 🚀 Objetivos Profissionais
+
+Foco em atuar como **Analista de Suporte N2/N1**, **Infraestrutura Júnior** ou **Operador de NOC/SOC**, visando a transição consolidada para a área de **Segurança da Informação**.
+
+---
+
+📬 **Como me encontrar:**
+* **LinkedIn:** Gabriel de Souza do Nascimento (https://www.linkedin.com/in/gabrielnascimentosouza/)
+* **E-mail:** gabriel.tec.tii@gmail.com
