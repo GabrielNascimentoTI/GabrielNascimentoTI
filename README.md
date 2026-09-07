@@ -16,7 +16,7 @@ Dedico parte do meu tempo desenvolvendo laboratórios práticos para simular top
 * Configuração de serviços de rede (DHCP, DNS) em servidores Linux
 * Monitoramento, análise de tráfego de rede e Hardening
 
-Link do Portfólio (https://github.com/GabrielNascimentoTI/rogue-dhcp-case..git)
+
 
 ## 🚀 Objetivos Profissionais
 
