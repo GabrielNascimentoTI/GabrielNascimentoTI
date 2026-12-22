@@ -6,7 +6,7 @@ Sou profissional  de Suporte Técnico com 2,5 anos de experiência prática em a
 
 * **Sistemas Operacionais:** Linux (Famílias RHEL/Fedora, Arch), Windows Client/Server
 * **Redes & Protocolos:** TCP/IP, DHCP, DNS, ARP, Subnetting, Roteamento, Segurança de Camada 2
-* **Ferramentas de Análise & CLI:** tcpdump, Nmap, ip route, ss, ping, traceroute
+* **Ferramentas de Análise & CLI:** tcpdump, Nmap, ip route,  ping, traceroute
 * **Infraestrutura Física:** Cabeamento estruturado, Crimpagem, Montagem e Manutenção de Hardware
 
 ## 🔬 Projetos & Home Lab
