@@ -1,6 +1,6 @@
 # Olá, eu sou o Gabriel Nascimento! 👋
 
-Sou profissional de Infraestrutura de TI e Suporte N2 com 2,5 anos de experiência prática em ambientes críticos de órgãos públicos. Atualmente, curso Análise e Desenvolvimento de Sistemas (UVA) e utilizo este espaço para documentar meus laboratórios práticos e projetos focados em Redes, Linux e Segurança da Informação.
+Sou profissional  de Suporte Técnico com 2,5 anos de experiência prática em ambientes críticos de órgãos públicos. Atualmente, curso Análise e Desenvolvimento de Sistemas (UVA) e utilizo este espaço para documentar meus laboratórios práticos e projetos focados em Redes, Linux e Segurança da Informação.
 
 ## 🛠️ Tecnologias e Ferramentas
 
