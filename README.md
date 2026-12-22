@@ -13,7 +13,7 @@ Sou profissional  de Suporte Técnico com 2,5 anos de experiência prática em a
 
 Dedico parte do meu tempo desenvolvendo laboratórios práticos para simular topologias reais, aplicando conceitos de:
 * Mitigação e isolamento de servidores DHCP maliciosos (Rogue DHCP)
-* Configuração de serviços de rede (DHCP, DNS) em servidores Linux
+* Configuração de serviços de rede (DHCP, DNS).
 * Monitoramento, análise de tráfego de rede e Hardening
 
 
